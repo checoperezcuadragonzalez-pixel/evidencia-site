@@ -1,35 +1,34 @@
-# Plan de Evidencia — Project Boy Academy
-
-Archivos para subir a Netlify vía GitHub.
+# Plan de Evidencia — Project Boy Academy · Lanzamiento 2026
 
 ## Archivos
 
-| Archivo | Uso |
-|---|---|
-| `index.html` | Página pública — comparte este link con los 22 leads |
-| `panel.html` | Panel privado tuyo — no compartas, pega el link de Netlify ahí |
-| `setting.html` | Guion de setting personalizado por lead |
-| `setting-general.html` | Guion de setting general (versión sin personalizar) |
+| Archivo | Descripción | Quién lo ve |
+|---|---|---|
+| `index.html` | Centro de operaciones (entrada del equipo) | Equipo con contraseña |
+| `planes.html` | Planes de Evidencia — lo que ven los leads | Los 22 leads |
+| `panel.html` | Panel con contraseñas y mensajes de WA | Equipo |
+| `setting.html` | Guion de setting personalizado por lead | Equipo |
+| `setting-general.html` | Guion de setting general | Equipo |
 
-## Instrucciones para subir a Netlify
+## Contraseñas
+
+- **Equipo (entrada al hub):** `PBA2026`
+- **Leads (cada quien tiene la suya):** ver `panel.html`
+
+## Cómo subir a Netlify
 
 ### Paso 1 — GitHub
-1. Crea un repo en github.com (privado si quieres)
-2. Sube los 4 archivos html a la raíz del repo
+1. Crea un repo en github.com (puede ser privado)
+2. Sube los 5 archivos html a la raíz
 
 ### Paso 2 — Netlify
-1. Entra a netlify.com
-2. "Add new site" → "Import an existing project" → GitHub
-3. Selecciona el repo
-4. Build command: dejar vacío
-5. Publish directory: dejar vacío (o poner `/`)
-6. Deploy
+1. netlify.com → "Add new site" → "Import from GitHub"
+2. Selecciona el repo
+3. Build command: vacío
+4. Publish directory: vacío
+5. Deploy — en 30 segundos tienes el link
 
-### Paso 3 — usar el link
-1. Netlify te da un link tipo `https://nombre-random.netlify.app`
-2. El link público que mandas a los leads es el de `index.html` — o sea solo: `https://nombre-random.netlify.app`
-3. Abre `panel.html` y pega ese link arriba — los mensajes y botones de WhatsApp se llenan solos
-
-## Privacidad
-- `index.html` — seguro para compartir (cada quien solo ve su plan con su contraseña)
-- `panel.html`, `setting.html`, `setting-general.html` — solo tú
+### Paso 3 — Usar
+- **Link del equipo:** `https://tu-site.netlify.app` (pide contraseña `PBA2026`)
+- **Link para los leads:** `https://tu-site.netlify.app/planes.html`
+- Abre `panel.html` dentro del hub, pega el link de planes arriba y los mensajes de WhatsApp se llenan solos
