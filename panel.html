@@ -1,0 +1,372 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel — Plan de Evidencia (privado)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0A0A0A;--card:#141414;--ink:#F2F2F2;--muted:#8C8C8C;--accent:#FACC15;--line:rgba(255,255,255,.10)}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',system-ui,sans-serif;line-height:1.5}
+.wrap{max-width:920px;margin:0 auto;padding:28px 18px 60px}
+.warn{font-family:'Permanent Marker',cursive;color:#000;background:var(--accent);display:inline-block;padding:5px 14px;border-radius:7px;transform:rotate(-1.5deg);font-size:14px;margin-bottom:16px}
+h1{font-weight:900;font-size:clamp(26px,7vw,40px);letter-spacing:-.02em;line-height:1}
+.lead{color:var(--muted);margin:8px 0 22px;font-size:15px}
+.linkbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.linkbox label{display:block;font-weight:700;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.linkbox input{width:100%;background:#1b1b1b;border:1.5px solid var(--line);color:var(--ink);font-size:15px;padding:13px;border-radius:10px;outline:none}
+.linkbox input:focus{border-color:var(--accent)}
+.linkbox .hint{color:var(--muted);font-size:13px;margin-top:8px}
+.summary{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.scard{flex:1;min-width:120px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.scard b{display:block;font-size:30px;font-weight:900;line-height:1}
+.scard span{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.num{font-weight:800;font-size:16px}
+.tag{font-size:11px;font-weight:800;letter-spacing:.04em;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.tag-hot{background:rgba(245,166,35,.16);color:#F5A623;border:1px solid rgba(245,166,35,.4)}
+.tag-mid{background:rgba(250,204,21,.14);color:var(--accent);border:1px solid rgba(250,204,21,.35)}
+.tag-low{background:#222;color:var(--muted);border:1px solid var(--line)}
+.meta{font-size:13px;color:var(--muted)}
+.goal{font-size:13px;color:#cfcfcf;background:#1a1a1a;border-radius:8px;padding:8px 10px;line-height:1.35}
+.pwline{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pwlbl{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.pw{font-family:'Inter';font-weight:900;letter-spacing:2px;color:var(--accent);font-size:18px}
+.mini{margin-left:auto;background:#222;border:1px solid var(--line);color:var(--ink);font-size:12px;padding:5px 10px;border-radius:7px;cursor:pointer}
+.mini:hover{border-color:var(--accent)}
+.actions{display:flex;gap:8px;margin-top:2px}
+.b1,.b2{flex:1;text-align:center;font-weight:800;font-size:14px;padding:11px;border-radius:10px;cursor:pointer;text-decoration:none;border:none}
+.b1{background:var(--accent);color:#000}
+.b2{background:#1b1b1b;color:var(--ink);border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.b2.dis{opacity:.4;pointer-events:none}
+.b1:active{transform:scale(.98)}
+.copied{background:#2ecc71!important;color:#000!important}
+</style></head>
+<body><div class="wrap">
+<span class="warn">Privado — no compartas este archivo</span>
+<h1>Panel · Plan de Evidencia</h1>
+<p class="lead">22 respuestas. Pega tu link, copia el mensaje de cada uno y arranca el setting. Ordenados por prioridad: las 🔥 ya tienen tracción o meta de dinero clara — empieza por esas.</p>
+
+<div class="linkbox">
+  <label>Link de tu página publicada</label>
+  <input id="link" placeholder="https://...  (pega aquí el link de planes-de-evidencia.html ya subido)">
+  <p class="hint">En cuanto lo pegues, todos los mensajes y botones de WhatsApp se llenan solos con el link correcto.</p>
+</div>
+
+<div class="summary">
+  <div class="scard"><b>8</b><span>🔥 Mentoría ($397)</span></div>
+  <div class="scard"><b>9</b><span>Anual ($115)</span></div>
+  <div class="scard"><b>5</b><span>Nutrir</span></div>
+  <div class="scard"><b>22</b><span>Total</span></div>
+</div>
+
+<div class="grid">
+    <div class="card" data-pw="EVIDQJD" data-num="17866338446" data-stage="Ya empecé, estancado">
+      <div class="card-top">
+        <div class="num">+17866338446</div>
+        <span class="tag tag-hot">🔥 Mentoría</span>
+      </div>
+      <div class="meta">Ya empecé, estancado · $0/mes</div>
+      <div class="goal">🎯 Ganar dinero y tener tu propia marca.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDQJD</code><button class="mini" onclick="copy('EVIDQJD',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/17866338446" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVIDCNB" data-num="34604076981" data-stage="Ya empecé, estancado">
+      <div class="card-top">
+        <div class="num">+34604076981</div>
+        <span class="tag tag-hot">🔥 Mentoría</span>
+      </div>
+      <div class="meta">Ya empecé, estancado · &lt;$100/mes</div>
+      <div class="goal">🎯 Ganar 1,000-3,000 al mes.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDCNB</code><button class="mini" onclick="copy('EVIDCNB',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/34604076981" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVID9CY" data-num="50664208686" data-stage="Ya generé algo, no constante">
+      <div class="card-top">
+        <div class="num">+50664208686</div>
+        <span class="tag tag-hot">🔥 Mentoría</span>
+      </div>
+      <div class="meta">Ya generé algo, no constante · &lt;$100/mes</div>
+      <div class="goal">🎯 Tener ingresos altos y constantes.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVID9CY</code><button class="mini" onclick="copy('EVID9CY',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/50664208686" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVID5E6" data-num="523341566277" data-stage="Ya empecé, estancado">
+      <div class="card-top">
+        <div class="num">+523341566277</div>
+        <span class="tag tag-hot">🔥 Mentoría</span>
+      </div>
+      <div class="meta">Ya empecé, estancado · $0/mes</div>
+      <div class="goal">🎯 Un número mínimo de clientes al mes.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVID5E6</code><button class="mini" onclick="copy('EVID5E6',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/523341566277" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVIDKFZ" data-num="525654328635" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+525654328635</div>
+        <span class="tag tag-hot">🔥 Mentoría</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Tener 1 o 2 casos de éxito de clientes de tu nicho.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDKFZ</code><button class="mini" onclick="copy('EVIDKFZ',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/525654328635" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVID6E7" data-num="529984821316" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+529984821316</div>
+        <span class="tag tag-hot">🔥 Mentoría</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Una mentalidad de progreso rápido, ser más productivo y aplicar lo aprendido para tus primeros clientes y ventas.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVID6E7</code><button class="mini" onclick="copy('EVID6E7',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/529984821316" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVIDXT4" data-num="5491167563612" data-stage="Ya empecé, estancado">
+      <div class="card-top">
+        <div class="num">+5491167563612</div>
+        <span class="tag tag-hot">🔥 Mentoría</span>
+      </div>
+      <div class="meta">Ya empecé, estancado · $0/mes</div>
+      <div class="goal">🎯 $250/mes, storytelling, comunicación, visibilidad, clientes ideales y conexión.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDXT4</code><button class="mini" onclick="copy('EVIDXT4',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/5491167563612" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVID4CT" data-num="5492954329276" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+5492954329276</div>
+        <span class="tag tag-hot">🔥 Mentoría</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Clientes.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVID4CT</code><button class="mini" onclick="copy('EVID4CT',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/5492954329276" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVIDXZJ" data-num="525536465522" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+525536465522</div>
+        <span class="tag tag-mid">Anual</span>
+      </div>
+      <div class="meta">Apenas empezando · &lt;$100/mes</div>
+      <div class="goal">🎯 Un cliente.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDXZJ</code><button class="mini" onclick="copy('EVIDXZJ',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/525536465522" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVIDR4P" data-num="525575509889" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+525575509889</div>
+        <span class="tag tag-mid">Anual</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Tus primeros 1000 dólares y más clientes futuros.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDR4P</code><button class="mini" onclick="copy('EVIDR4P',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/525575509889" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVIDR7J" data-num="525642960805" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+525642960805</div>
+        <span class="tag tag-mid">Anual</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 El reto de los mil dólares, yendo al gym y con clientes fijos.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDR7J</code><button class="mini" onclick="copy('EVIDR7J',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/525642960805" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVIDGAJ" data-num="528136050430" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+528136050430</div>
+        <span class="tag tag-mid">Anual</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Empezar con uno, dos o tres clientes, escalando sus marcas.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDGAJ</code><button class="mini" onclick="copy('EVIDGAJ',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/528136050430" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVIDMP3" data-num="543815490739" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+543815490739</div>
+        <span class="tag tag-mid">Anual</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 $1,000-2,000 USD.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDMP3</code><button class="mini" onclick="copy('EVIDMP3',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/543815490739" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVID9FP" data-num="573118490904" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+573118490904</div>
+        <span class="tag tag-mid">Anual</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Disciplina total — la vamos a convertir en algo cumplible.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVID9FP</code><button class="mini" onclick="copy('EVID9FP',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/573118490904" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVIDPTR" data-num="573228541450" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+573228541450</div>
+        <span class="tag tag-mid">Anual</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Tener 1 o 2 clientes estables aplicando todo lo que estás aprendiendo.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDPTR</code><button class="mini" onclick="copy('EVIDPTR',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/573228541450" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVIDTH9" data-num="573232504080" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+573232504080</div>
+        <span class="tag tag-mid">Anual</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Haber generado al menos 100 dólares en 90 días y construir una personalidad disciplinada.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDTH9</code><button class="mini" onclick="copy('EVIDTH9',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/573232504080" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVIDMD3" data-num="593992939043" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+593992939043</div>
+        <span class="tag tag-mid">Anual</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Conseguir 400 dólares.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDMD3</code><button class="mini" onclick="copy('EVIDMD3',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/593992939043" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVIDN5U" data-num="19142234807" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+19142234807</div>
+        <span class="tag tag-low">Nutrir</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Hablar más y, a través de eso, generar dinero.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDN5U</code><button class="mini" onclick="copy('EVIDN5U',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/19142234807" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVID23P" data-num="522461924743" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+522461924743</div>
+        <span class="tag tag-low">Nutrir</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Empezar a generar una audiencia con objetivos comunes para luego ayudar a adolescentes como mentor.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVID23P</code><button class="mini" onclick="copy('EVID23P',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/522461924743" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVID7PF" data-num="527341251873" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+527341251873</div>
+        <span class="tag tag-low">Nutrir</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Tener esa manera de ingreso para ir mejorando y cumplir tus metas.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVID7PF</code><button class="mini" onclick="copy('EVID7PF',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/527341251873" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVIDFM5" data-num="59173074509" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+59173074509</div>
+        <span class="tag tag-low">Nutrir</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Dinero y confianza.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVIDFM5</code><button class="mini" onclick="copy('EVIDFM5',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/59173074509" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div>
+    <div class="card" data-pw="EVID3UT" data-num="593963893994" data-stage="Apenas empezando">
+      <div class="card-top">
+        <div class="num">+593963893994</div>
+        <span class="tag tag-low">Nutrir</span>
+      </div>
+      <div class="meta">Apenas empezando · $0/mes</div>
+      <div class="goal">🎯 Dinero, claridad para gestionar tu tiempo, mente tranquila sin ansiedad, y dejar de saltarte pasos.</div>
+      <div class="pwline"><span class="pwlbl">Contraseña</span><code class="pw">EVID3UT</code><button class="mini" onclick="copy('EVID3UT',this)">Copiar</button></div>
+      <div class="actions">
+        <button class="b1" onclick="copyMsg(this)">Copiar mensaje</button>
+        <a class="b2" data-base="https://wa.me/593963893994" target="_blank" rel="noopener">Abrir WhatsApp ↗</a>
+      </div>
+    </div></div>
+</div>
+<script>
+const linkInput=document.getElementById('link');
+function msgFor(pw){
+  const link=linkInput.value.trim()|| '[PEGA TU LINK AQUÍ]';
+  return "Ey 👋 ya quedó tu Plan de Evidencia, hecho a mano para ti.\n\n"+
+    "Entra aquí 👉 "+link+"\n"+
+    "y desbloquéalo con tu contraseña: "+pw+"\n\n"+
+    "Léelo completo, una vez con calma. Cuando termines me contestas por aquí y me dices qué fase se te hace más difícil de arrancar — de ahí seguimos. 🔥";
+}
+function copy(t,btn){navigator.clipboard.writeText(t);if(btn){const o=btn.textContent;btn.textContent='✓';btn.classList.add('copied');setTimeout(()=>{btn.textContent=o;btn.classList.remove('copied')},1200)}}
+function copyMsg(btn){const pw=btn.closest('.card').dataset.pw;copy(msgFor(pw));const o=btn.textContent;btn.textContent='✓ Copiado';btn.classList.add('copied');setTimeout(()=>{btn.textContent=o;btn.classList.remove('copied')},1300)}
+function refreshWa(){
+  document.querySelectorAll('.b2').forEach(a=>{
+    const card=a.closest('.card');const pw=card.dataset.pw;const base=a.dataset.base;
+    a.href=base+'?text='+encodeURIComponent(msgFor(pw));
+  });
+}
+linkInput.addEventListener('input',refreshWa);
+refreshWa();
+</script>
+</body></html>
